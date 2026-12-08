@@ -25,12 +25,29 @@ profile.cov
 go.work
 go.work.sum
 
-# env file
+# Local credentials and data
 .env
+.env.*
+!.env.example
+.secret
+.secret.*
+.secrets
+/.aws/
+*.pem
+*.key
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
 
 # Editor/IDE
-# .idea/
-# .vscode/
+.idea/
+.vscode/
 
 # Package
 *package*.json
+
+# Serverless build output
+/.serverless/
+/forti-lover-community.tar

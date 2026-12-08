@@ -1,0 +1,79 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: dynamodb-local
+  namespace: forti-lover-dev
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dynamodb-local
+  namespace: forti-lover-dev
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: dynamodb-local
+  template:
+    metadata:
+      labels:
+        app: dynamodb-local
+    spec:
+      securityContext:
+        fsGroup: 1000
+      containers:
+        - name: dynamodb
+          image: amazon/dynamodb-local:latest
+          args: ["-jar", "DynamoDBLocal.jar", "-sharedDb", "-dbPath", "/home/dynamodblocal/data"]
+          ports:
+            - name: dynamodb
+              containerPort: 8000
+          readinessProbe:
+            tcpSocket:
+              port: dynamodb
+          volumeMounts:
+            - name: data
+              mountPath: /home/dynamodblocal/data
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: dynamodb-local
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamodb-local
+  namespace: forti-lover-dev
+spec:
+  selector:
+    app: dynamodb-local
+  ports:
+    - name: dynamodb
+      port: 8000
+      targetPort: dynamodb
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: seed-posts
+  namespace: forti-lover-dev
+spec:
+  backoffLimit: 6
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: seed
+          image: forti-lover-community:dev
+          imagePullPolicy: Never
+          args: ["-seed-posts"]
+          envFrom:
+            - configMapRef:
+                name: posts-dev

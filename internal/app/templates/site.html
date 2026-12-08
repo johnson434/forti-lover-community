@@ -1,0 +1,232 @@
+{{define "layout"}}<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{.Title}} · Forti Lover Community</title>
+  <link rel="stylesheet" href="/static/site.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-fortigate" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-fortianalyzer" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15v-3m5 3V8m5 7V5"/></symbol>
+  <symbol id="i-fortimanager" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="6" rx="1"/><rect x="3" y="15" width="7" height="6" rx="1"/><rect x="14" y="15" width="7" height="6" rx="1"/><path d="M12 9v3m-6 3v-3h12v3"/></symbol>
+  <symbol id="i-fortisase" viewBox="0 0 24 24"><path d="M6 18a4 4 0 0 1-.5-8A6 6 0 0 1 17 8.5 4.8 4.8 0 0 1 18.5 18H6Z"/><path d="m10 13 2 2 3-3"/></symbol>
+  <symbol id="i-fortisiem" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 6-6m-6 6h.01"/></symbol>
+  <symbol id="i-fortisoar" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 10 3 2-3 2m6 0h4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg><use href="#i-fortigate"/></svg></span>Forti Lover <span class="brand-community">Community</span></a>
+    {{if .LoginEnabled}}
+    <div class="header-account">
+      {{if .HeaderMember.ID}}
+      <a href="/community/profile" aria-label="내 프로필: {{.HeaderMember.Nickname}}">
+        {{if .HeaderMember.Picture}}<img src="{{.HeaderMember.Picture}}" alt="" referrerpolicy="no-referrer">{{end}}
+        <span>{{.HeaderMember.Nickname}}</span>
+      </a>
+      {{else}}<a href="/auth/login">로그인</a>{{end}}
+    </div>
+    {{end}}
+  </div>
+</header>
+<main class="wrap">
+  {{if eq .View "sizing"}}{{template "sizing" .Sizing}}{{end}}
+  {{if eq .View "home"}}{{template "home" .}}{{end}}
+  {{if eq .View "solution"}}{{template "solution" .}}{{end}}
+  {{if eq .View "post"}}{{template "post" .}}{{end}}
+  {{if eq .View "certifications"}}{{template "certifications" .}}{{end}}
+  {{if eq .View "editor"}}{{template "editor" .}}{{end}}
+  {{if eq .View "profile"}}{{template "profile" .}}{{end}}
+</main>
+<footer class="wrap footer"><span>Forti Lover Community</span><span>Fortinet 엔지니어 커뮤니티</span></footer>
+</body>
+</html>{{end}}
+
+{{define "home"}}
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Fortinet 기술 자료실<span>.</span></h1>
+    <p>솔루션별 장비 선정 기준, 운영 이슈, 구축 가이드를 찾아보세요.</p>
+  </div>
+</section>
+<nav class="home-sections" aria-label="홈 화면">
+  <a href="/" {{if ne .Category "tools"}}aria-current="page"{{end}}>제품별 게시판</a>
+  <a href="/?section=tools" {{if eq .Category "tools"}}aria-current="page"{{end}}>도구</a>
+</nav>
+{{if ne .Category "tools"}}
+<section id="solutions" aria-labelledby="solutions-title">
+  <h2 id="solutions-title">제품별 게시판</h2>
+  <div class="solution-grid">
+    {{range .Solutions}}{{if ne .Slug "tools"}}
+    <a class="solution-card" href="/solutions/{{.Slug}}">
+      <span class="icon-box"><svg aria-hidden="true"><use href="#i-{{.Slug}}"/></svg></span>
+      <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <h3>{{.Name}}</h3>
+      <p>{{.Description}}</p>
+    </a>
+    {{end}}{{end}}
+  </div>
+</section>
+{{else}}
+<section class="solution-grid home-tools" aria-label="도구">
+  <a class="tool-link" href="/tools/sizing">
+    <span class="icon-box"><svg aria-hidden="true"><use href="#i-fortigate"/></svg></span>
+    <span><strong>FortiGate 사이징</strong><small>요구 사양에 맞는 모델 검색</small></span>
+    <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+  </a>
+  <a class="tool-link" href="/tools/certifications">
+    <span class="icon-box"><svg aria-hidden="true"><use href="#i-search"/></svg></span>
+    <span><strong>전파인증 조회</strong><small>기본 모델 및 파생모델 검색</small></span>
+    <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+  </a>
+  <a class="tool-link" href="/solutions/tools">
+    <span class="icon-box"><svg aria-hidden="true"><use href="#i-tools"/></svg></span>
+    <span><strong>Tools 게시판</strong><small>직접 만든 도구와 사용법</small></span>
+    <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+  </a>
+</section>
+{{end}}
+{{end}}
+
+{{define "solution"}}
+<div class="breadcrumb"><a href="/#solutions">제품별 게시판</a><span aria-hidden="true">/</span><span>{{.Solution.Name}}</span></div>
+<section class="page-heading">
+  <span class="icon-box"><svg aria-hidden="true"><use href="#i-{{.Solution.Slug}}"/></svg></span>
+  <h1>{{.Solution.Name}}</h1>
+  <p>{{.Solution.Description}}</p>
+</section>
+<nav class="filters" aria-label="게시글 분류">
+  {{range .Categories}}<a href="/solutions/{{$.Solution.Slug}}?category={{.Slug}}&amp;q={{$.Query}}" {{if eq .Slug $.Category}}aria-current="page"{{end}}>{{.Name}}</a>{{end}}
+</nav>
+
+<div class="post-list">
+  {{range .Notices}}
+  <a class="post-row post-row-notice" href="/solutions/{{$.Solution.Slug}}/posts/{{.Slug}}">
+    <span class="tag">공지</span>
+    <span><strong>{{.Title}}</strong><small>{{.Summary}}</small></span>
+    <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+  </a>
+  {{end}}
+  {{range .Posts}}
+  <a class="post-row" href="/solutions/{{$.Solution.Slug}}/posts/{{.Slug}}">
+    <span class="tag">{{.Label}}</span>
+    <span><strong>{{.Title}}</strong><small>{{.Summary}}</small></span>
+    <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+  </a>
+  {{else}}{{if or .Query (not .Notices)}}<p class="empty">{{if .Query}}일치하는 글이 없습니다.{{else}}등록된 글이 없습니다.{{end}}</p>{{end}}{{end}}
+</div>
+{{if .PageLinks}}
+<nav class="board-pagination" aria-label="게시판 페이지">
+  {{range .PageLinks}}<a href="{{.URL}}" {{if .Current}}aria-current="page"{{end}}>{{.Number}}</a>{{end}}
+</nav>
+{{end}}
+
+<form class="search board-search" action="/solutions/{{.Solution.Slug}}" method="get">
+  {{if .Category}}<input type="hidden" name="category" value="{{.Category}}">{{end}}
+  <label for="board-q">제목·본문 검색</label>
+  <div class="search-input">
+    <input id="board-q" name="q" type="search" value="{{.Query}}">
+    <button type="submit">검색</button>
+  </div>
+</form>
+
+{{end}}
+
+{{define "post"}}
+<div class="breadcrumb"><a href="/#solutions">제품별 게시판</a><span aria-hidden="true">/</span><a href="/solutions/{{.Solution.Slug}}">{{.Solution.Name}}</a></div>
+{{template "board-notices" .}}
+<article class="article">
+  <header class="page-heading">
+    <span class="tag">{{.Post.Label}}</span>
+    <h1>{{.Post.Title}}</h1>
+    <p>{{.Post.Summary}}</p>
+    {{if .Community.Member.Admin}}
+    <div class="post-actions">
+      <a href="/admin/posts?solution={{.Solution.Slug}}&amp;slug={{.Post.Slug}}">수정</a>
+      <form id="post-delete" method="post" action="/admin/posts/delete">
+        {{template "comment-fields" .}}
+        <button type="submit" disabled>삭제</button>
+      </form>
+    </div>
+    {{end}}
+  </header>
+  <div class="prose" id="post-content">
+    {{range .Body}}
+      {{if .Image}}<figure><img class="post-image" src="{{.Image}}" alt="{{.Alt}}"></figure>{{else if .Code}}<pre><code>{{.Code}}</code></pre>{{else if .Heading}}<h2>{{bodyLinks .Heading}}</h2>{{else if .Items}}<ul>{{range .Items}}<li>{{bodyLinks .}}</li>{{end}}</ul>{{else}}<p>{{bodyLinks .Text}}</p>{{end}}
+    {{end}}
+    {{with .Post.ReferenceURL}}<a href="{{.}}">{{if eq $.Solution.Slug "tools"}}도구 열기{{else}}참고 자료{{end}}</a>{{end}}
+  </div>
+</article>
+<dialog id="external-link-dialog" class="external-link-dialog" aria-labelledby="external-link-title" aria-describedby="external-link-warning">
+  <div class="external-link-icon" aria-hidden="true">!</div>
+  <h2 id="external-link-title">외부 사이트로 이동할까요?</h2>
+  <p id="external-link-warning">이 링크는 커뮤니티 밖의 사이트로 연결됩니다. 로그인 정보나 개인정보를 입력하기 전에 주소를 확인하세요.</p>
+  <div class="external-link-target">
+    <strong id="external-link-host"></strong>
+    <p id="external-link-url"></p>
+  </div>
+  <div class="external-link-actions">
+    <form method="dialog"><button autofocus>취소</button></form>
+    <a id="external-link-continue" target="_blank" rel="noopener noreferrer">외부 사이트로 이동</a>
+  </div>
+</dialog>
+<script src="/static/post-actions.js?v=4" defer></script>
+{{if .Community.Error}}<p>{{.Community.Error}}</p>{{else if .Discussion.Enabled}}{{template "discussion" .}}{{end}}
+{{end}}
+
+{{define "certifications"}}
+<div class="breadcrumb"><a href="/">홈</a><span aria-hidden="true">/</span><span>전파인증 조회</span></div>
+<section class="page-heading">
+  <h1>전파인증 조회</h1>
+  <p>Fortinet 장비의 기본 모델명이나 파생모델명을 검색하세요.</p>
+</section>
+<form class="search" action="/tools/certifications" method="get">
+  <label for="q">모델명 또는 제품명</label>
+  <div class="search-input">
+    <input id="q" name="q" type="search" placeholder="예: FG-3000G-TAA" value="{{.Query}}" required>
+    <button type="submit">검색</button>
+  </div>
+</form>
+{{if .Query}}
+<section class="results" aria-labelledby="results-title">
+  <h2 id="results-title">검색 결과 <span>{{len .Matches}}건</span></h2>
+  {{range $category, $matches := .MatchGroups}}
+  <h3> {{$category}} <small>{{len $matches}}건</small></h3>
+  {{range $matches}}
+  <article class="result">
+    <span class="tag">{{if eq .Kind "derivativeModel"}}파생모델 일치{{else if eq .Kind "baseModel"}}기본 모델 일치{{else}}제품명 일치{{end}}</span>
+    <h3>{{.Record.ProductName}}</h3>
+    <dl>
+      <div><dt>기본 모델</dt><dd>{{.Record.BaseModel}}</dd></div>
+      <div><dt>인증번호</dt><dd>{{.Record.CertificationNumber}}</dd></div>
+      <div><dt>인증 상태</dt><dd>{{.Record.CertificationStatus}}</dd></div>
+      <div><dt>인증일</dt><dd>{{.Record.CertificationDate}}</dd></div>
+    </dl>
+    {{with .MatchedDerivatives}}
+    <p>검색어가 포함된 파생 모델</p>
+    <ul>{{range .}}<li>{{.}}</li>{{end}}</ul>
+    {{end}}
+    <details>
+      <summary>전체 파생 모델 {{len .Record.DerivativeModels}}개</summary>
+      {{with .Record.DerivativeModels}}<ul>{{range .}}<li>{{.}}</li>{{end}}</ul>{{else}}<p>등록된 파생 모델이 없습니다.</p>{{end}}
+    </details>
+  </article>
+  {{end}}
+  {{else}}<p class="empty">현재 데이터에 일치하는 인증 기록이 없습니다.</p>{{end}}
+</section>
+{{end}}
+{{end}}
+
+{{define "board-notices"}}
+{{if .Notices}}
+<section class="board-notices" aria-label="게시판 공지">
+  {{range .Notices}}
+  <a href="/solutions/{{$.Solution.Slug}}/posts/{{.Slug}}"><span class="tag">공지</span> {{.Title}}</a>
+  {{end}}
+</section>
+{{end}}
+{{end}}

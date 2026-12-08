@@ -1,15 +1,128 @@
-# "org" ensures this Service is used with the correct Serverless Framework Access Key.
 org: fortilover
-# "app" enables Serverless Framework Dashboard features and sharing them with other Services.
 app: forti-lover-community
-# "service" is the name of this project. This will also be added to your AWS resource names.
 service: forti-lover-community
+frameworkVersion: '4'
+
+stages:
+  default:
+    params:
+      appEnv: dev
+  prod:
+    params:
+      appEnv: prod
 
 provider:
   name: aws
-  runtime: python3.14
+  stage: go-dev
+  region: ap-northeast-2
   architecture: arm64
+  environment:
+    APP_ENV: ${param:appEnv}
+    GOOGLE_CLIENT_ID: ${env:GOOGLE_CLIENT_ID, ''}
+    GOOGLE_CLIENT_SECRET: ${env:GOOGLE_CLIENT_SECRET, ''}
+    PUBLIC_BASE_URL: ${env:PUBLIC_BASE_URL, ''}
+    SESSION_KEY: ${env:SESSION_KEY, ''}
+    ADMIN_GOOGLE_SUBJECTS: ${env:ADMIN_GOOGLE_SUBJECTS, ''}
+    POSTS_TABLE:
+      Ref: PostsTable
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - dynamodb:GetItem
+            - dynamodb:Query
+            - dynamodb:PutItem
+          Resource:
+            Fn::GetAtt: [PostsTable, Arn]
+  ecr:
+    images:
+      api:
+        path: .
+        platform: linux/arm64
+        provenance: 'false'
+        buildOptions:
+          - --target=lambda
 
 functions:
   hello:
-    handler: handler.hello
+    image: api
+    events:
+      - httpApi:
+          method: GET
+          path: /
+      - httpApi:
+          method: GET
+          path: /solutions/{solution}
+      - httpApi:
+          method: GET
+          path: /solutions/{solution}/posts/{post}
+      - httpApi:
+          method: GET
+          path: /tools/certifications
+      - httpApi:
+          method: GET
+          path: /tools/sizing
+      - httpApi:
+          method: GET
+          path: /tools/sizing/model
+      - httpApi:
+          method: GET
+          path: /api/v1/sizing
+      - httpApi:
+          method: GET
+          path: /static/site.css
+      - httpApi:
+          method: GET
+          path: /static/editor.js
+      - httpApi:
+          method: GET
+          path: /auth/login
+      - httpApi:
+          method: GET
+          path: /auth/callback
+      - httpApi:
+          method: POST
+          path: /auth/logout
+      - httpApi:
+          method: GET
+          path: /community/profile
+      - httpApi:
+          method: POST
+          path: /community/profile
+      - httpApi:
+          method: POST
+          path: /community/comments
+      - httpApi:
+          method: GET
+          path: /admin/posts
+      - httpApi:
+          method: POST
+          path: /admin/posts
+      - httpApi:
+          method: GET
+          path: /media/{id}
+      - httpApi:
+          method: POST
+          path: /admin/posts/delete
+      - httpApi:
+          method: GET
+          path: /static/post-actions.js
+
+resources:
+  Resources:
+    PostsTable:
+      Type: AWS::DynamoDB::Table
+      Properties:
+        TableName: ${self:service}-${sls:stage}-posts
+        BillingMode: PAY_PER_REQUEST
+        AttributeDefinitions:
+          - AttributeName: solution
+            AttributeType: S
+          - AttributeName: slug
+            AttributeType: S
+        KeySchema:
+          - AttributeName: solution
+            KeyType: HASH
+          - AttributeName: slug
+            KeyType: RANGE

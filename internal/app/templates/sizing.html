@@ -1,0 +1,73 @@
+{{define "sizing"}}
+{{if .Detail}}
+<div class="breadcrumb"><a href="/tools/sizing">FortiGate 사이징</a><span aria-hidden="true">/</span><span>{{.Detail.Name}}</span></div>
+<section class="page-heading">
+  <h1>{{.Detail.Name}}</h1>
+  <p><a href="{{.Source}}">Fortinet Product Matrix</a></p>
+</section>
+<div class="result sizing-detail">{{template "sizing-specs" .}}</div>
+{{else}}
+<section class="page-heading">
+  <h1>FortiGate 사이징</h1>
+  <p>처리량은 Matrix 시험 조건 기준이며, 로컬 스토리지는 표기된 디스크 용량 합계입니다. <a href="{{.Source}}">Fortinet Product Matrix</a></p>
+</section>
+<div class="sizing-layout">
+  <form class="sizing-form" action="/tools/sizing" method="get" aria-labelledby="sizing-conditions">
+    <h2 id="sizing-conditions">검색 조건</h2>
+    <p>아는 값만 입력하세요. 빈 항목은 검색에 적용하지 않습니다.</p>
+    <div class="sizing-fields">{{range .Basic}}{{template "sizing-input" .}}{{end}}</div>
+    <details class="sizing-advanced" {{if .AdvancedOpen}}open{{end}}>
+      <summary>추가 검색 조건</summary>
+      <div class="sizing-fields">{{range .Advanced}}{{template "sizing-input" .}}{{end}}</div>
+    </details>
+    <button type="submit">검색</button>
+  </form>
+  <section class="results sizing-results" aria-labelledby="sizing-results">
+    <h2 id="sizing-results">모델 목록 {{if not .Error}}<span>{{len .Models}}건</span>{{end}}</h2>
+    {{if .Error}}
+    <p class="empty" role="alert">{{.Error}}</p>
+    {{else}}
+    {{range $model := .Models}}
+    <details class="result">
+      <summary>{{$model.Name}}</summary>
+      <dl>
+        {{range $.Group.Fields}}
+        {{$spec := index $model.Values .Key}}
+        {{$criterion := index $.Inputs .Key}}
+        {{if ne $spec nil}}
+        <div {{if $criterion}}class="sizing-matched-spec"{{end}}>
+          <dt>{{.Label}}</dt>
+          <dd>{{sizingValue $spec}}</dd>
+          {{if $criterion}}
+          <dd class="sizing-criterion">검색 조건 {{if eq .Type "bool"}}{{if eq $criterion "yes"}}예{{else}}아니요{{end}}{{else}}{{$criterion}}{{if eq .Type "min"}} 이상{{else if eq .Type "max"}} 이하{{end}}{{end}}</dd>
+          {{end}}
+        </div>
+        {{end}}
+        {{end}}
+      </dl>
+      <a class="sizing-detail-link" href="/tools/sizing/model?name={{$model.Name}}">모델 상세 보기</a>
+    </details>
+    {{else}}<p class="empty">조건을 만족하는 제품이 없습니다.</p>{{end}}
+    {{end}}
+  </section>
+</div>
+{{end}}
+{{end}}
+
+{{define "sizing-specs"}}
+<dl>{{range .Group.Fields}}{{$spec := index $.Detail.Values .Key}}{{if ne $spec nil}}<div><dt>{{.Label}}</dt><dd>{{sizingValue $spec}}</dd></div>{{end}}{{end}}</dl>
+{{end}}
+
+{{define "sizing-input"}}
+<div class="sizing-field">
+  <label for="size-{{.Key}}">{{.Label}}</label>
+  {{if eq .Type "bool"}}
+  <select id="size-{{.Key}}" name="{{.Key}}" aria-describedby="hint-{{.Key}}"><option value="">전체</option><option value="yes" {{if eq .Value "yes"}}selected{{end}}>예</option><option value="no" {{if eq .Value "no"}}selected{{end}}>아니요</option></select>
+  {{else if eq .Type "text"}}
+  <input id="size-{{.Key}}" name="{{.Key}}" value="{{.Value}}" placeholder="{{.Example}}" aria-describedby="hint-{{.Key}}">
+  {{else}}
+  <input id="size-{{.Key}}" name="{{.Key}}" type="number" step="{{.Step}}" min="0" value="{{.Value}}" placeholder="{{.Example}}" aria-describedby="hint-{{.Key}}">
+  {{end}}
+  <small id="hint-{{.Key}}">{{.Hint}}</small>
+</div>
+{{end}}

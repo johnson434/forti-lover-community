@@ -1,0 +1,4134 @@
+[
+  {
+    "sourceRow": 1,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 1048G",
+    "baseModel": "FS-1048G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-09-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-1048G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-1048G-LENC",
+      "FS-1048G-TAA-FGDUS",
+      "FS-1048G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 2,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3001G",
+    "baseModel": "FG-3001G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-09-01",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3001G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3001G-TAA",
+      "FortiGate 3000G",
+      "FG-3000G-LENC",
+      "FG-3000G-TAA-FGDUS",
+      "FG-3001G-LENC",
+      "FG-3001G-TAA-FGDUS",
+      "FG-3000G",
+      "FG-3000G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 3,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3801G",
+    "baseModel": "FG-3801G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-08-25",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3801G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3801G-TAA",
+      "FortiGate 3800G",
+      "FG-3800G-LENC",
+      "FG-3800G-TAA-FGDUS",
+      "FG-3801G-LENC",
+      "FG-3801G-TAA-FGDUS",
+      "FG-3800G",
+      "FG-3800G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 4,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 401G",
+    "baseModel": "FG-401G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-08-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-401G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-401G-TAA",
+      "FG-400G-LENC",
+      "FG-400G-TAA-FGDUS",
+      "FG-400G",
+      "FG-401G-LENC",
+      "FG-401G-TAA-FGDUS",
+      "FG-400G-TAA",
+      "FortiGate 400G"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 5,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 51G",
+    "baseModel": "FG-51G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-04-01",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-51G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-51G-TAA",
+      "FG-50G-LENC",
+      "FG-50G-TAA-FGDUS",
+      "FG-50G",
+      "FG-51G-LENC",
+      "FG-51G-TAA-FGDUS",
+      "FG-50G-TAA",
+      "FortiGate 50G"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 6,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 31G",
+    "baseModel": "FG-31G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-03-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-31G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-31G-TAA-FGDUS",
+      "FG-31G-LENC",
+      "FG-30G-TAA",
+      "FG-30G-TAA-FGDUS",
+      "FG-31G-TAA",
+      "FG-30G-LENC",
+      "FortiGate 30G",
+      "FG-30G"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 7,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 701G",
+    "baseModel": "FG-701G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-03-03",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-701G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-701G-TAA",
+      "FG-700G-LENC",
+      "FG-700G-TAA-FGDUS",
+      "FG-700G",
+      "FG-701G-LENC",
+      "FG-701G-TAA-FGDUS",
+      "FG-700G-TAA",
+      "FortiGate 700G"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 8,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 3700G",
+    "baseModel": "FAZ-3700G",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2026-01-29",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-3700G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAZ-3700G-LENC",
+      "FAZ-3700G-TAA-FGDUS",
+      "FMG-3700G",
+      "FAZ-3700G-TAA",
+      "FortiManager 3700G",
+      "FMG-3700G-LENC",
+      "FMG-3700G-TAA-FGDUS",
+      "FMG-3700G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 9,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 71G-POE",
+    "baseModel": "FG-71G-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-01-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-71G-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-71G-POE-LENC",
+      "FG-71G-POE-TAA-FGDUS",
+      "FG-70G-POE-LENC",
+      "FG-70G-POE-TAA-FGDUS",
+      "FortiGate 70G-POE",
+      "FG-71G-POE-TAA",
+      "FG-70G-POE-TAA",
+      "FG-70G-POE"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 10,
+    "applicant": "Fortinet",
+    "productName": "FortiGateRugged 70G",
+    "baseModel": "FGR-70G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-01-06",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FGR-70G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FGR-70G-LENC",
+      "FGR-70G-TAA-FGDUS",
+      "FGR-70G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 11,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitchRugged 112F-POE",
+    "baseModel": "FSR-112F-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2026-01-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSR-112F-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSR-112F-POE-LENC",
+      "FSR-112F-POE-TAA-FGDUS",
+      "FSR-112F-POE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 12,
+    "applicant": "Fortinet",
+    "productName": "FortiNDR 2500G",
+    "baseModel": "FNR-2500G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-12-03",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FNR-2500G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FNR-2500G-TAA",
+      "FNR-2500G-LENC",
+      "FNR-2500G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 13,
+    "applicant": "Fortinet",
+    "productName": "FortiExtender 511G",
+    "baseModel": "FEX-511G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-12-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FEX-511G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FEX-511G-TAA",
+      "FEX-511G-LENC",
+      "FEX-511G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 14,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 110G-FPOE",
+    "baseModel": "FS-110G-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-11-12",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-110G-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-110G-FPOE-LENC",
+      "FS-110G-FPOE-TAA-FGDUS",
+      "FS-110G-FPOE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 15,
+    "applicant": "Fortinet",
+    "productName": "FortiPAM 1000G",
+    "baseModel": "FPA-1000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-10-15",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPA-1000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIPAM-1000G",
+      "FPA-1000G-LENC",
+      "FPA-1000G-TAA",
+      "FPA-1000G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 16,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 201G",
+    "baseModel": "FG-201G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-10-01",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-201G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-201G",
+      "FG-201G-LENC",
+      "FG-201G-TAA",
+      "FG-201G-TAA-FGDUS",
+      "FortiGate 200G",
+      "FG-200G",
+      "FORTIGATE-200G",
+      "FG-200G-LENC",
+      "FG-200G-TAA",
+      "FG-200G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 17,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 71G",
+    "baseModel": "FG-71G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-09-12",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-71G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-71G-LENC",
+      "FORTIGATE-71G",
+      "FG-71G-TAA",
+      "FortiGate 70G",
+      "FG-71G-TAA-FGDUS",
+      "FG-70G",
+      "FG-70G-TAA",
+      "FORTIGATE-70G",
+      "FG-70G-LENC",
+      "FG-70G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 18,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 124G",
+    "baseModel": "FS-124G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-08-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-124G",
+      "FS-124G-TAA",
+      "FS-124G-LENC",
+      "FS-124G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 19,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 124G-FPOE",
+    "baseModel": "FS-124G-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-08-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124G-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-124G-FPOE",
+      "FS-124G-FPOE-TAA",
+      "FS-124G-FPOE-LENC",
+      "FS-124G-FPOE-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 20,
+    "applicant": "Fortinet",
+    "productName": "FortiSandbox 3000G",
+    "baseModel": "FSA-3000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-08-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSA-3000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISANDBOX-3000G",
+      "FSA-3000G-TAA",
+      "FSA-3000G-LENC",
+      "FSA-3000G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 21,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 231K",
+    "baseModel": "FAP-231K",
+    "manufacturingCountry": "베트남",
+    "certificationDate": "2025-07-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-231K",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-231K-LENC",
+      "FORTIAP-231K",
+      "FAP-231K-TAA",
+      "FAP-231K-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 22,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 432G",
+    "baseModel": "FAP-432G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-07-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-432G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-432G",
+      "FAP-432G-LENC",
+      "FAP-432G-TAA-FGDUS",
+      "FAP-432G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 23,
+    "applicant": "Fortinet",
+    "productName": "FortiPAM 3000G",
+    "baseModel": "FPA-3000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-06-12",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPA-3000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIPAM-3000G",
+      "FPA-3000G-TAA",
+      "FPA-3000G-LENC",
+      "FPA-3000G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 24,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 121G",
+    "baseModel": "FG-121G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-06-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-121G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-121G-LENC",
+      "FG-121G-TAA-FGDUS",
+      "FG-120G",
+      "FG-120G-LENC",
+      "FORTIGATE-121G",
+      "FG-121G-TAA",
+      "FortiGate 120G",
+      "FORTIGATE-120G",
+      "FG-120G-TAA",
+      "FG-120G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 25,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 91G",
+    "baseModel": "FG-91G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-05-26",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-91G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-91G",
+      "FG-91G-TAA",
+      "FG-90G",
+      "FG-90G-LENC",
+      "FG-90G-TAA-FGDUS",
+      "FG-91G-LENC",
+      "FG-91G-TAA-FGDUS",
+      "FortiGate 90G",
+      "FORTIGATE-90G",
+      "FG-90G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 26,
+    "applicant": "Fortinet",
+    "productName": "FortiTester 100F",
+    "baseModel": "FTS-100F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-05-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FTS-100F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FTS-100F-LENC",
+      "FTS-100F-TAA-FGDUS",
+      "FORTITESTER-100F",
+      "FTS-100F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 27,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 443K",
+    "baseModel": "FAP-443K",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-04-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-443K",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-443K-LENC",
+      "FAP-443K-TAA-FGDUS",
+      "FAP-441K",
+      "FAP-441K-LENC",
+      "FAP-441K-TAA-FGDUS",
+      "FORTIAP-443K",
+      "FAP-443K-TAA",
+      "FortiAP 441K",
+      "FORTIAP-441K",
+      "FAP-441K-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 28,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitchRugged 108F",
+    "baseModel": "FSR-108F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-04-18",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSR-108F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSR-108F-LENC",
+      "FSR-108F-TAA-FGDUS",
+      "FORTISWITCHRUGGED-108F",
+      "FSR-108F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 29,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 648F-FPOE",
+    "baseModel": "FS-648F-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-04-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-648F-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-648F-FPOE-TAA",
+      "FORTISWITCH-648F-FPOE",
+      "FS-648F-FPOE-LENC",
+      "FS-648F-FPOE-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 30,
+    "applicant": "Fortinet",
+    "productName": "FortiDeceptorRugged 100G",
+    "baseModel": "FDR-100G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2025-01-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FDR-100G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIDECEPTORRUGGED-100G",
+      "FDR-100G-TAA",
+      "FDR-100G-LENC",
+      "FDR-100G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 31,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitchRugged 424F-POE",
+    "baseModel": "FSR-424F-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-12-12",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSR-424F-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSR-424F-POE-LENC",
+      "FSR-424F-POE-TAA-FGDUS",
+      "FORTISWITCHRUGGED-424F-POE",
+      "FSR-424F-POE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 32,
+    "applicant": "Fortinet",
+    "productName": "FortiNDR 1000F",
+    "baseModel": "FNR-1000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-12-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FNR-1000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiNDR 1000F",
+      "FNR-1000F-LENC",
+      "FNR-1000F-TAA-FGDUS",
+      "FORTINDR-1000F",
+      "FNR-1000F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 33,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 4801F",
+    "baseModel": "FG-4801F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-09-20",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-4801F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-4801F-TAA",
+      "FortiGate 4800F",
+      "FORTIGATE-4801F",
+      "FG-4801F-LENC",
+      "FG-4801F-TAA-FGDUS",
+      "FG-4800F",
+      "FG-4800F-LENC",
+      "FG-4800F-TAA-FGDUS",
+      "FORTIGATE-4800F",
+      "FG-4800F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 34,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 901G",
+    "baseModel": "FG-901G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-09-05",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-901G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-901G-LENC",
+      "FG-901G-TAA-FGDUS",
+      "FortiGate 900G",
+      "FG-900G-LENC",
+      "FORTIGATE-901G",
+      "FG-901G-TAA",
+      "FORTIGATE-900G",
+      "FG-900G",
+      "FG-900G-TAA",
+      "FG-900G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 35,
+    "applicant": "Fortinet",
+    "productName": "FortiManager 1000G",
+    "baseModel": "FMG-1000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-09-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FMG-1000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAnalyzer 1000G",
+      "FORTIANALYZER-1000G",
+      "FAZ-1000G",
+      "FAZ-1000G-TAA",
+      "FAZ-1000G-LENC",
+      "FAZ-1000G-TAA-FGDUS",
+      "FMG-1000G-LENC",
+      "FMG-1000G-TAA-FGDUS",
+      "FORTIMANAGER-1000G",
+      "FMG-1000G-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 36,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 3100G",
+    "baseModel": "FAZ-3100G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-08-22",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-3100G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIANALYZER-3100G",
+      "FAZ-3100G-LENC",
+      "FAZ-3100G-TAA",
+      "FORTIMANAGER-3100G",
+      "FMG-3100G-LENC",
+      "FMG-3100G-TAA-FGDUS",
+      "FAZ-3100G-TAA-FGDUS",
+      "FMG-3100G",
+      "FMG-3100G-TAA",
+      "FortiManager 3100G"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 37,
+    "applicant": "Fortinet",
+    "productName": "FortiProxy 2000G",
+    "baseModel": "FPX-2000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-08-05",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPX-2000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIPROXY-2000G",
+      "FPX-2000G-LENC",
+      "FPX-2000G-TAA",
+      "FPX-2000G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 38,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 3510G",
+    "baseModel": "FAZ-3510G",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2024-07-05",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-3510G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIANALYZER-3510G",
+      "FAZ-3510G-TAA",
+      "FAZ-3510G-LENC",
+      "FAZ-3510G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 39,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 624F-FPOE",
+    "baseModel": "FS-624F-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-07-05",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-624F-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-624F-FPOE-LENC",
+      "FS-624F-FPOE-TAA-FGDUS",
+      "FORTISWITCH-624F-FPOE",
+      "FS-624F-FPOE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 40,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 624F",
+    "baseModel": "FS-624F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-07-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-624F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-624F-LENC",
+      "FS-624F-TAA-FGDUS",
+      "FORTISWITCH-624F",
+      "FS-624F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 41,
+    "applicant": "Fortinet",
+    "productName": "FortiManager 410G",
+    "baseModel": "FMG-410G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-06-25",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FMG-410G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIMANAGER-410G",
+      "FMG-410G-LENC",
+      "FMG-410G-TAA",
+      "FMG-410G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 42,
+    "applicant": "Fortinet",
+    "productName": "FortiDeceptor 1000G",
+    "baseModel": "FDC-1000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-06-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FDC-1000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIDECEPTOR-1000G",
+      "FDC-1000G-LENC",
+      "FDC-1000G-TAA",
+      "FDC-1000G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 43,
+    "applicant": "Fortinet",
+    "productName": "FortiGateRugged 70F",
+    "baseModel": "FGR-70F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-06-18",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FGR-70F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATERUGGED-70F",
+      "FGR-70F-TAA",
+      "FGR-70F-LENC",
+      "FGR-70F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 44,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 433G",
+    "baseModel": "FAP-433G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-05-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-433G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-433G",
+      "FAP-433G-TAA",
+      "FortiAP 431G",
+      "FAP-431G",
+      "FAP-431G-TAA",
+      "FortiAP 433G",
+      "FAP-433G-LENC",
+      "FAP-433G-TAA-FGDUS",
+      "FORTIAP-431G",
+      "FAP-431G-LENC",
+      "FAP-431G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 45,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 1024E",
+    "baseModel": "FS-1024E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-05-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-1024E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-1024E-LENC",
+      "FS-1024E-TAA-FGDUS",
+      "FORTISWITCH-1024E",
+      "FS-1024E-TAA",
+      "FortiSwitch 1024E"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 46,
+    "applicant": "주식회사 피케이엘",
+    "productName": "FORTIGATE 200F",
+    "baseModel": "FG-200F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2024-04-25",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-PK2-FG-200F",
+    "manufacturer": "FORTINET, INC.",
+    "derivativeModels": [],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 47,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3701F",
+    "baseModel": "FG-3701F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-04-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3701F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3701F-LENC",
+      "FG-3701F-TAA-FGDUS",
+      "FORTIGATE-3700F",
+      "FG-3700F-LENC",
+      "FG-3700F-TAA-FGDUS",
+      "FORTIGATE-3701F",
+      "FG-3701F-TAA",
+      "FortiGate 3700F",
+      "FG-3700F",
+      "FG-3700F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 48,
+    "applicant": "Fortinet",
+    "productName": "FortiSandbox 1500G",
+    "baseModel": "FSA-1500G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-03-20",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSA-1500G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISANDBOX-1500G",
+      "FSA-1500G-TAA",
+      "FSA-1500G-LENC",
+      "FSA-1500G-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 49,
+    "applicant": "Fortinet",
+    "productName": "FortiSandbox 500G",
+    "baseModel": "FSA-500G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-03-20",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSA-500G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISANDBOX-500G",
+      "FSA-500G-TAA",
+      "FSA-500G-LENC",
+      "FSA-500G-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 50,
+    "applicant": "Fortinet",
+    "productName": "FortiADC 220F",
+    "baseModel": "FAD-220F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2024-03-18",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAD-220F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIADC-220F",
+      "FAD-220F-LENC",
+      "FAD-220F-TAA",
+      "FAD-220F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 51,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 601F",
+    "baseModel": "FG-601F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-03-18",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-601F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-601F",
+      "FG-601F-TAA-FGDUS",
+      "FG-600F",
+      "FG-601F-TAA",
+      "FORTIGATE-600F",
+      "FG-600F-LENC",
+      "FG-601F-USG",
+      "FG-600F-USG",
+      "FG-600F-TAA-FGDUS",
+      "FG-601F-LENC",
+      "FortiGate 600F",
+      "FG-600F-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 52,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 810G",
+    "baseModel": "FAZ-810G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2024-03-15",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-810G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAZ-810G-LENC",
+      "FORTIANALYZER-810G",
+      "FAZ-810G-TAA",
+      "FAZ-810G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 53,
+    "applicant": "Fortinet",
+    "productName": "FortiAuthenticator 3000F",
+    "baseModel": "FAC-3000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-12-26",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAC-3000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAUTHENTICATOR-3000F",
+      "FAC-3000F-TAA",
+      "FAC-3000F-LENC",
+      "FAC-3000F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 54,
+    "applicant": "Fortinet",
+    "productName": "FortiProxy 4000G",
+    "baseModel": "FPX-4000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-12-26",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPX-4000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIPROXY-4000G",
+      "FPX-4000G-TAA",
+      "FPX-4000G-LENC",
+      "FPX-4000G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 55,
+    "applicant": "Fortinet",
+    "productName": "FortiProxy 400G",
+    "baseModel": "FPX-400G",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2023-12-26",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPX-400G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FPX-400G-TAA",
+      "FPX-400G-LENC",
+      "FORTIPROXY-400G",
+      "FPX-400G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 56,
+    "applicant": "Fortinet",
+    "productName": "Switching Power Adapter",
+    "baseModel": "SP-FG60E-PDC-5",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2023-12-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-SP-FG60E-PDC-5",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSP036-RHBN3"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 57,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 81F-POE",
+    "baseModel": "FG-81F-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-12-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-81F-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-81F-POE-LENC",
+      "FG-81F-POE-TAA-FGDUS",
+      "FG-80F-POE",
+      "FG-80F-POE-LENC",
+      "FG-80F-POE-TAA-FGDUS",
+      "FORTIGATE-81F-POE",
+      "FG-81F-POE-TAA",
+      "FortiGate 80F-POE",
+      "FORTIGATE-80F-POE",
+      "FG-80F-POE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 58,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 1001F",
+    "baseModel": "FG-1001F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-07-21",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-1001F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-1001F",
+      "FG-1001F-TAA",
+      "FG-1000F",
+      "FG-1000F-LENC",
+      "FG-1000F-TAA-FGDUS",
+      "FG-1001F-LENC",
+      "FG-1001F-TAA-FGDUS",
+      "FORTIGATE-1000F",
+      "FG-1000F-TAA",
+      "FortiGate 1000F"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 59,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 108F-POE",
+    "baseModel": "FS-108F-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-06-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-108F-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-108F-POE-LENC",
+      "FS-108F-POE-TAA-FGDUS",
+      "FORTISWITCH-108F-POE",
+      "FS-108F-POE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 60,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 231G",
+    "baseModel": "FAP-231G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-06-13",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-231G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAP 233G",
+      "FAP-233G",
+      "FORTIAP-233G",
+      "FAP-233G-LENC",
+      "FAP-233G-TAA-FGDUS",
+      "FORTIAP-231G",
+      "FAP-231G-TAA",
+      "FAP-231G-TAA-FGDUS",
+      "FAP-233G-TAA",
+      "FortiAP 231G",
+      "FAP-231G-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 61,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 4401F-DC",
+    "baseModel": "FG-4401F-DC",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-06-01",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-4401F-DC",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-4401F-DC-LENC",
+      "FG-4401F-DC-TAA-FGDUS",
+      "FORTIGATE-4400F-DC",
+      "FG-4400F-DC-LENC",
+      "FG-4400F-DC-TAA-FGDUS",
+      "FORTIGATE-4401F-DC",
+      "FG-4401F-DC-TAA",
+      "FortiGate 4400F-DC",
+      "FG-4400F-DC",
+      "FG-4400F-DC-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 62,
+    "applicant": "Fortinet",
+    "productName": "FS-548D-FPOE",
+    "baseModel": "FS-548D-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-05-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-548D-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-548D-FPOE-LENC",
+      "FS-548D-FPOE-TAA-FGDUS",
+      "FORTISWITCH-548D-FPOE",
+      "FS-548D-FPOE-TAA",
+      "?FortiSwitch 548D-FPOE"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 63,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 4400F",
+    "baseModel": "FG-4400F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-05-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-4400F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-4400F",
+      "FG-4400F-TAA",
+      "FG-4400F-LENC",
+      "FG-4400F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 64,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 432F",
+    "baseModel": "FAP-432F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-04-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-432F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-432F-LENC",
+      "FAP-432F-TAA",
+      "FAP-432F-TAA-FGDUS",
+      "FORTIAP-432F"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 65,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 223E",
+    "baseModel": "FAP-223E++",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-04-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP223E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-223E++-LENC",
+      "FAP-223E++-TAA-FGDUS",
+      "FORTIAP-221E",
+      "FAP-221E++-LENC",
+      "FAP-221E++-TAA-FGDUS",
+      "FORTIAP-223",
+      "FAP-223E++-TAA",
+      "FortiAP 221E",
+      "FAP-221E++",
+      "FAP-221E++-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 66,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitchRugged 112D-POE",
+    "baseModel": "FSR-112D-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-04-25",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSR-112D-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSR-112D-POE-TAA-FGDUS",
+      "FORTISWITCHRUGGED-112D-POE",
+      "FSR-112D-POE-LENC",
+      "FSR-112D-POE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 67,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 148F-FPOE",
+    "baseModel": "FS-148F-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-03-23",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-148F-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-148F-FPOE",
+      "FS-148F-FPOE-TAA-FGDUS",
+      "FS-148F-FPOE-TAA",
+      "FS-148F-FPOE-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 68,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 401F",
+    "baseModel": "FG-401F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-03-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-401F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-401F-TAA-FGDUS",
+      "FG-400F-TAA",
+      "FG-401F-TAA",
+      "FG-400F-LENC",
+      "FG-401F-LENC",
+      "FG-400F",
+      "FORTIGATE-401F",
+      "FORTIGATE-400F",
+      "FG-400F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 69,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 401E-DC",
+    "baseModel": "FG-401E-DC",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-03-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-401E-DC",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-401E-DC-LENC",
+      "FG-401E-DC-TAA-FGDUS",
+      "FG-400E-DC",
+      "FG-400E-DC-TAA",
+      "FORTIGATE-401E-DC",
+      "FG-401E-DC-TAA",
+      "FORTIGATE-400E-DC",
+      "FG-400E-DC-LENC",
+      "FG-400E-DC-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 70,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 124F-FPOE",
+    "baseModel": "FS-124F-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-03-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124F-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-124F-FPOE-LENC",
+      "FS-124F-FPOE-TAA-FGDUS",
+      "FORTISWITCH-124F-FPOE",
+      "FS-124F-FPOE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 71,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 148E-POE",
+    "baseModel": "FS-148E-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-03-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-148E-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-148E-POE-LENC",
+      "FS-148E-POE-TAA-FGDUS",
+      "FORTISWITCH-148E-POE",
+      "FS-148E-POE-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 72,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 1100E-DC",
+    "baseModel": "FG-1100E-DC",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2023-03-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-1100E-DC",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-1100E-DC-LENC",
+      "FG-1100E-DC-TAA-FGDUS",
+      "FORTIGATE-1100E-DC",
+      "FG-1100E-DC-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 73,
+    "applicant": "Fortinet",
+    "productName": "FortiProxy 4000E",
+    "baseModel": "FPX-4000E",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2023-03-07",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPX-4000E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FPX-4000E-LENC",
+      "FPX-4000E-TAA-FGDUS",
+      "FORTIPROXY-4000E",
+      "FPX-4000E-TAA"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 74,
+    "applicant": "Fortinet",
+    "productName": "컴퓨터용 전원공급장치",
+    "baseModel": "SP-FAZ800G-PS",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2023-02-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-SP-FAZ800G-PS",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "R1BA2301B"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 75,
+    "applicant": "Fortinet",
+    "productName": "Switching Power Supply",
+    "baseModel": "SP-FML900F-PS",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2023-02-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-SP-FML900F-PS",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSP320-20RGGBA",
+      "FSP320-20RCB"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 76,
+    "applicant": "Fortinet",
+    "productName": "POWER SUPPLY",
+    "baseModel": "SP-FSA1000F-PS",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2023-02-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-SP-FSA1000F-PS",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "YM-2301E",
+      "YM-2301EA33R"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 77,
+    "applicant": "Fortinet",
+    "productName": "POWER SUPPLY",
+    "baseModel": "SP-FAD400F-PS",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2023-02-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-SP-FAD400F-PS",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "YSED0300AM"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 78,
+    "applicant": "Fortinet",
+    "productName": "FortiWiFi 81F-2R",
+    "baseModel": "FWF-81F-2R",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-12-01",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FWF-81F-2R",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWF-81F-2R-USG",
+      "FWF-80F-2R",
+      "FWF-80F-2R-USG",
+      "FORTIWIFI-81F-2R",
+      "FWF-81F-2R-LENC",
+      "FORTIWIFI-80F-2R",
+      "FWF-80F-2R-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 79,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 3032E",
+    "baseModel": "FS-3032E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-10-18",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-3032E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-3032E",
+      "FS-3032E-LENC",
+      "FS-3032E-USG"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 80,
+    "applicant": "Fortinet",
+    "productName": "FortiMail 3000F",
+    "baseModel": "FML-3000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-09-15",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FML-3000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FML-3000F-USG",
+      "FORTIMAIL-3000F",
+      "FML-3000F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 81,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 71F",
+    "baseModel": "FG-71F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-08-29",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-71F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-71F",
+      "FG-71F-LENC",
+      "FortiGate 70F",
+      "FG-70F-USG",
+      "FG-71F-USG",
+      "FG-70F",
+      "FORTIGATE-70F",
+      "FG-70F-LENC",
+      "FDC-100G",
+      "FORTIDECEPTOR-100G",
+      "FDC-100G-TAA",
+      "FortiDeceptor 100G",
+      "FDC-100G-LENC",
+      "FDC-100G-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 82,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 148F",
+    "baseModel": "FS-148F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-08-22",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-148F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-148F",
+      "FS-148F-LENC",
+      "FS-148F-USG"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 83,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3001F",
+    "baseModel": "FG-3001F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-06-21",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3001F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3001F-USG",
+      "FORTIGATE-3000F",
+      "FG-3000F-LENC",
+      "FORTIGATE-3001F",
+      "FG-3001F-LENC",
+      "FG-3000F",
+      "FortiGate 3000F",
+      "FG-3000F-USG"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 84,
+    "applicant": "Fortinet",
+    "productName": "FortiMail 2000F",
+    "baseModel": "FML-2000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-04-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FML-2000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FML-2000F-USG",
+      "FORTIMAIL-2000F",
+      "FML-2000F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 85,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 108F-FPOE",
+    "baseModel": "FS-108F-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-04-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-108F-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-108F-FPOE",
+      "FS-108F-FPOE-USG",
+      "FortiSwitch 108F-FPOE",
+      "FS-108F-FPOE-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 86,
+    "applicant": "Fortinet",
+    "productName": "FortiManager 400G",
+    "baseModel": "FMG-400G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-04-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FMG-400G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiManager 400G",
+      "FMG-400G-USG",
+      "FORTIMANAGER-400G",
+      "FMG-400G-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 87,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch T1024E",
+    "baseModel": "FS-T1024E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-03-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-T1024E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-T1024E",
+      "FS-T1024E-USG",
+      "FortiSwitch T1024E",
+      "FS-T1024E-LENC",
+      "FS-1024E"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 88,
+    "applicant": "Fortinet",
+    "productName": "Network Security Gateway",
+    "baseModel": "FortiWiFi 40F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-03-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FWF-40F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWF-40F",
+      "FORTIWIFI-40F",
+      "FWF-40F-USG",
+      "FWF-40F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 89,
+    "applicant": "Fortinet",
+    "productName": "Network Security Gateway",
+    "baseModel": "FortiWiFi 61F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-03-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FWF-61F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWF-61F",
+      "FORTIWIFI-61F",
+      "FWF-61F-USG",
+      "FWF-61F-LENC",
+      "FortiWiFi 60F",
+      "FWF-60F",
+      "FORTIWIFI-60F",
+      "FWF-60F-USG",
+      "FWF-60F-LENC",
+      "FortiGate 61F",
+      "FG-61F",
+      "FORTIGATE-61F",
+      "FG-61F-USG",
+      "FG-61F-LENC",
+      "FortiGate 60F",
+      "FG-60F",
+      "FORTIGATE-60F",
+      "FG-60F-USG",
+      "FG-60F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 90,
+    "applicant": "Fortinet",
+    "productName": "PCIEV1.0-FRT01 WLAN 802.11AC 3x3 PCIE Module",
+    "baseModel": "P25037-01",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2022-03-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-P25037-01",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 91,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 108F",
+    "baseModel": "FS-108F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-03-03",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-108F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-108F-USG",
+      "FS-108F-LENC",
+      "FORTISWITCH-108F"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 92,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3501F",
+    "baseModel": "FG-3501F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-02-21",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3501F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3501F-USG",
+      "FG-3500F",
+      "FORTIGATE-3501F",
+      "FG-3501F-LENC",
+      "FortiGate 3500F",
+      "FORTIGATE-3500F",
+      "FG-3500F-USG",
+      "FG-3500F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 93,
+    "applicant": "Fortinet",
+    "productName": "FortiGateRugged 60F",
+    "baseModel": "FGR-60F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-02-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FGR-60F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FGR-60F-USG",
+      "FORTIGATERUGGED-60F",
+      "FGR-60F-LENC",
+      "FGR-60F-TAA",
+      "FortiGateRugged 60F",
+      "FGR-60F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 94,
+    "applicant": "Fortinet",
+    "productName": "FortiSandBox 3000F",
+    "baseModel": "FSA-3000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-02-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSA-3000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSA-3000F-USG",
+      "FORTISANDBOX-3000F",
+      "FSA-3000F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 95,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 234F",
+    "baseModel": "FAP-234F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-02-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-234F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAP 234F",
+      "FORTIAP-234F",
+      "FAP-234F-USG",
+      "FAP-234F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 96,
+    "applicant": "Fortinet",
+    "productName": "Secured Wireless Access Point",
+    "baseModel": "FAP-U231F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2022-01-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-U231F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAP U231F",
+      "FORTIAP-U231F",
+      "FAP-U231F-USG",
+      "FAP-U231F-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 97,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 124F-POE",
+    "baseModel": "FS-124F-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-11-26",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124F-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-124F-POE-USG",
+      "FS-124F-POE-LENC",
+      "FortiSwitch 124F-POE",
+      "FORTISWITCH-124F-POE"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 98,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 424E-POE",
+    "baseModel": "FS-424E-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-11-26",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-424E-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-424E-POE-USG",
+      "FortiSwitch 424E-POE",
+      "FORTISWITCH-424E-POE",
+      "FS424E-POE-LENC"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 99,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 23JF",
+    "baseModel": "FAP-23JF",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-11-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-23JF",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-23JF",
+      "FAP-23JF-LENC",
+      "FortiAP 23JF",
+      "FAP-23JF-USG"
+    ],
+    "sourceFile": "Device_list.xls"
+  },
+  {
+    "sourceRow": 1,
+    "applicant": "Fortinet",
+    "productName": "FortiAuthenticator 800F",
+    "baseModel": "FAC-800F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-10-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAC-800F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAUTHENTICATOR-800F",
+      "FAC-800F-LENC",
+      "FortiAuthenticator 800F",
+      "FAC-800F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 2,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 124F",
+    "baseModel": "FS-124F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-10-06",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-124F",
+      "FS-124F-LENC",
+      "FortiSwitch 124F",
+      "FS-124F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 3,
+    "applicant": "Fortinet",
+    "productName": "FortiAuthenticator 300F",
+    "baseModel": "FAC-300F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-09-23",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAC-300F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAuthenticator 300F",
+      "FAC-300F-USG",
+      "FORTIAUTHENTICATOR-300F",
+      "FAC-300F-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 4,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 40F",
+    "baseModel": "FG-40F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-09-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-40F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-40F",
+      "FG-40F-LENC",
+      "FG-40F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 5,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 800G",
+    "baseModel": "FAZ-800G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-09-06",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-800G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAnalyzer 800G",
+      "FAZ-800G-USG",
+      "FORTIANALYZER-800G",
+      "FAZ-800G-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 6,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 101F",
+    "baseModel": "FG-101F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-08-25",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FGT101F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-100F",
+      "FG-101F-USG",
+      "FG-100F-LENC",
+      "FortiGate 101F",
+      "FORTIGATE-101F",
+      "FG-100F-USG",
+      "FortiGate 100F",
+      "FG-100F",
+      "FG-101F-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 7,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 150G",
+    "baseModel": "FAZ-150G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-07-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-150G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAnalyzer 150G",
+      "FAZ-150G-USG",
+      "FORTIANALYZER-150G",
+      "FAZ-150G-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 8,
+    "applicant": "Fortinet",
+    "productName": "FortiSiem 3500G",
+    "baseModel": "FSM-3500G",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2021-06-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSM-3500G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSM-3500G-USG",
+      "FAZ-3500G",
+      "FORTISIEM-3500G",
+      "FSM-3500G-LENC",
+      "FortiAnalyzer 3500G",
+      "FAZ-3500G-USG",
+      "FORTIANALYZER-3500G",
+      "FAZ-3500G-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 9,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 300G",
+    "baseModel": "FAZ-300G",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2021-06-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-300G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAZ-300G-USG",
+      "FMG-200G",
+      "FORTIMANAGER-200G",
+      "FMG-200G-LENC",
+      "FORTIANALYZER-300G",
+      "FAZ-300G-LENC",
+      "FortiManager 200G",
+      "FMG-200G-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 10,
+    "applicant": "Fortinet",
+    "productName": "Secured Wireless Access Point",
+    "baseModel": "FAP-231F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-06-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-231F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAP 231F",
+      "FORTIAP-231F",
+      "FAP-231F-USG",
+      "FAP-231F-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 11,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 201F",
+    "baseModel": "FG-201F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-05-12",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-201F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-201F",
+      "FortiGate 201F",
+      "FG-201F-USG",
+      "FG-201F-LENC",
+      "FortiGate 200F",
+      "FG-200F-USG",
+      "FG-200F",
+      "FORTIGATE-200F",
+      "FG-200F-LENC",
+      "FG-201F-TAA",
+      "FG-200F-TAA",
+      "FG-201F-TAA-FGDUS",
+      "FG-200F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 12,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 81F",
+    "baseModel": "FG-81F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-05-12",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-81F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-81F",
+      "FG-81F-LENC",
+      "FORTIGATE-80F",
+      "FG-80F-LENC",
+      "FG-81F-USG",
+      "FG-80F",
+      "FortiGate 81F",
+      "FortiGate 80F",
+      "FG-80F-USG",
+      "FortiGate 80F-Bypass",
+      "FG-80F-Bypass-USG",
+      "FG-80F-Bypass",
+      "FORTIGATE-80F-Bypass",
+      "FG-80F-Bypass-LENC",
+      "FG-81F-TAA",
+      "FG-80F-TAA",
+      "FG-81F-TAA-FGDUS",
+      "FG-80F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 13,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 601E",
+    "baseModel": "FG-601E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-04-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG601E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiGate 601E",
+      "FG-601E-USG",
+      "FG-600E",
+      "FORTIGATE-600E",
+      "FG-600E-LENC",
+      "FORTIGATE-601E",
+      "FG-601E-LENC",
+      "FortiGate 600E",
+      "FG-600E-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 14,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 101F",
+    "baseModel": "FG-101F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-04-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG101F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiGate 101F",
+      "FG-101F-USG",
+      "FG-100F",
+      "FORTIGATE-100F",
+      "FG-100F-LENC",
+      "FORTIGATE-101F",
+      "FG-101F-LENC",
+      "FortiGate 100F",
+      "FG-100F-USG",
+      "FG-101F-TAA-FGDUS",
+      "FG-100F-TAA-FGDUS",
+      "FG-101F-TAA",
+      "FG-100F-TAA"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 15,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 401E",
+    "baseModel": "FG-401E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-04-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG401E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-401E",
+      "FG-401E-LENC",
+      "FortiGate 400E",
+      "FortiGate 401E",
+      "FG-401E-USG",
+      "FG-400E",
+      "FORTIGATE-400E",
+      "FG-400E-LENC",
+      "FG-400E-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 16,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 148F-POE",
+    "baseModel": "FS-148F-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-04-06",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-148F-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-148F-POE",
+      "FS-148F-POE-LENC",
+      "FortiSwitch 148F-POE",
+      "FS-148F-POE-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 17,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 2601F",
+    "baseModel": "FG-2601F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-04-06",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-2601F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-2601F",
+      "FG-2601F-LENC",
+      "FortiGate 2600F",
+      "FG-2600F-USG",
+      "FortiGate 2601F",
+      "FG-2601F-USG",
+      "FG-2600F",
+      "FORTIGATE-2600F",
+      "FG-2600F-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 18,
+    "applicant": "Fortinet",
+    "productName": "FortiExtender 211E",
+    "baseModel": "FEX-211E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2021-02-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FEX-211E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIEXTENDER-211E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 19,
+    "applicant": "Fortinet",
+    "productName": "SFP",
+    "baseModel": "FN-TRAN-SFP+SR",
+    "manufacturingCountry": "말레이시아",
+    "certificationDate": "2021-02-03",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-SFPSR",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 20,
+    "applicant": "Fortinet",
+    "productName": "QSFP",
+    "baseModel": "FN-TRAN-QSFP28-SR",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2021-01-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-QSFP28",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 21,
+    "applicant": "Fortinet",
+    "productName": "FortiAP U422EVF",
+    "baseModel": "FAP-U422EV",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2021-01-13",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-U422EV",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-U422EV",
+      "FortiAP U422EV",
+      "FAP-U422EV-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 22,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 108E-POE",
+    "baseModel": "FS-108E-POE",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2021-01-08",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-108E-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiSwitch 108E-POE",
+      "FORTISWITCH-108E-POE"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 23,
+    "applicant": "Fortinet",
+    "productName": "FortiMail 400F",
+    "baseModel": "FML-400F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-12-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FML-400F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiMail 400F",
+      "FVE-2000F",
+      "FortiVoice 2000F",
+      "FORTIMAIL-400F",
+      "FML-400E-USG",
+      "FORTIVOICE-2000F",
+      "FVE-2000F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 24,
+    "applicant": "Fortinet",
+    "productName": "FortiProxy 2000E",
+    "baseModel": "FPX-2000E",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2020-12-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPX-2000E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiProxy 2000E",
+      "FPX-2000E-USG",
+      "FORTIPROXY-2000E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 25,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-1500D",
+    "baseModel": "FG-1500D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-12-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG1500D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-1500D-USG",
+      "FORTIGATE-1500D"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 26,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-201E",
+    "baseModel": "FG-201E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-12-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG201E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-201E-USG",
+      "FG-200E",
+      "FORTIGATE-201E",
+      "FORTIGATE-200E",
+      "FG-200E-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 27,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-1200D",
+    "baseModel": "FG-1200D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-12-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG1200D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-1200D",
+      "FG-1200D-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 28,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 3000G",
+    "baseModel": "FAZ-3000G",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-12-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-3000G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiAnalyzer 3000G",
+      "FORTIMANAGER-3000G",
+      "FMG-3000G",
+      "FORTIANALYZER-3000G",
+      "FAZ-3000G-USG",
+      "FortiManager 3000G",
+      "FMG-3000G-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 29,
+    "applicant": "Fortinet",
+    "productName": "FortiAP 431F",
+    "baseModel": "FAP-431F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-12-01",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-431F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-431F",
+      "FortiAP 431F",
+      "FAP-433F",
+      "FortiAP 433F",
+      "FAP-431F-USG",
+      "FORTIAP-433F",
+      "FAP-433F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 30,
+    "applicant": "Fortinet",
+    "productName": "QSFP",
+    "baseModel": "FN-TRAN-QSFP+SR",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2020-11-25",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-QSFP",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 31,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 1801F",
+    "baseModel": "FG-1801F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-11-20",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-1801F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIGATE-1801F",
+      "FG-1800F",
+      "FORTIGATE-1800F",
+      "FortiGate 1801F",
+      "FG-1801F-USG",
+      "FortiGate 1800F",
+      "FG-1800F-USG",
+      "FG-1801F-LENC",
+      "FG-1800F-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 32,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 4201F",
+    "baseModel": "FG-4201F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-09-29",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-4201F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiGate 4201F",
+      "FG-4201F-USG",
+      "FortiGate 4200F",
+      "FG-4200F-USG",
+      "FORTIGATE-4201F",
+      "FG-4200F",
+      "FORTIGATE-4200F",
+      "FG-4201F-TAA-FGDUS",
+      "FG-4200F-LENC",
+      "FG-4201F-LENC",
+      "FG-4201F-TAA",
+      "FG-4200F-TAA",
+      "FG-4200F-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 33,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-1024D",
+    "baseModel": "FS-1024D",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2020-09-29",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS1024D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 34,
+    "applicant": "Fortinet",
+    "productName": "FortiProxy 400E",
+    "baseModel": "FPX-400E",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2020-09-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FPX-400E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiProxy 400E",
+      "FPX-400E-USG",
+      "FORTIPROXY-400E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 35,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 424E-FPOE",
+    "baseModel": "FS-424E-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-09-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-424E-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-424E-FPOE",
+      "FortiSwitch 424E-FPOE",
+      "FS-424E-FPOE-USG",
+      "FS-424E-FPOE-TAA",
+      "FS-424E-FPOE-LENC",
+      "FS-424E-FPOE-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 36,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 448E",
+    "baseModel": "FS-448E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-08-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-448E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-448E",
+      "FortiSwitch 448E",
+      "FS-448E-USG",
+      "FS-448E-TAA",
+      "FS-448E-LENC",
+      "FS-448E-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 37,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 448E-FPOE",
+    "baseModel": "FS-448E-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-08-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-448E-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISWITCH-448E-FPOE",
+      "FortiSwitch 448E-FPOE",
+      "FS-448E-FPOE-USG",
+      "FS-448E-FPOE-TAA",
+      "FS-448E-FPOE-LENC",
+      "FS-448E-FPOE-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 38,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 424E",
+    "baseModel": "FS-424E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-08-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-424E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiSwitch 424E",
+      "FS-424E-USG",
+      "FORTISWITCH-424E",
+      "FS-424E-LENC",
+      "FS-424E-TAA",
+      "FS-424E-TAA-FGDUS"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 39,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-U431F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-08-07",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAP-U431F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-U433F-USG",
+      "FortiAP U433F",
+      "FORTIAP-U431F",
+      "FAP-U431F-USG",
+      "FortiAP U431F",
+      "FORTIAP-U433F",
+      "FAP-U433F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 40,
+    "applicant": "Fortinet",
+    "productName": "FortiManager 1000F",
+    "baseModel": "FMG-1000F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2020-07-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FMG-1000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIMANAGER-1000F",
+      "FMG-1000F-USG",
+      "FortiManager 1000F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 41,
+    "applicant": "Fortinet",
+    "productName": "FortiVoice 5000F",
+    "baseModel": "FVE-5000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-07-09",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FVE-5000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIMAIL-900F",
+      "FML-900F-USG",
+      "FortiVoice 5000F",
+      "FML-900F",
+      "FortiMail 900F",
+      "FORTIVOICE-5000F",
+      "FVE-5000F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 42,
+    "applicant": "Fortinet",
+    "productName": "SFP",
+    "baseModel": "FS-TRAN-SFP+SR",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-06-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSTRAN",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 43,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3301E",
+    "baseModel": "FG-3301E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-06-18",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3301E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FortiGate 3301E",
+      "FORTIGATE-3300E",
+      "FG-3300E-USG",
+      "FORTIGATE-3301E",
+      "FG-3301E-USG",
+      "FG-3300E",
+      "FortiGate 3300E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 44,
+    "applicant": "Fortinet",
+    "productName": "FortiMail 200F",
+    "baseModel": "FML-200F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-04-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FML-200F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FML-200F-USG",
+      "FVE-500F-USG",
+      "FVE-500F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 45,
+    "applicant": "Fortinet",
+    "productName": "SFP",
+    "baseModel": "FG-TRAN-QSFP+SR+BIDI",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2020-04-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-BIDI",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 46,
+    "applicant": "Fortinet",
+    "productName": "FortiAnalyzer 1000F",
+    "baseModel": "FAZ-1000F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2020-04-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-1000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIANALYZER-1000F",
+      "FAZ-1000F-USG",
+      "FortiAnalyzer 1000F",
+      "FAZ-1000F-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 47,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 61F",
+    "baseModel": "FG-61F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-03-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-61F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-60F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 48,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch M426E-FPOE",
+    "baseModel": "FS-M426E-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-02-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-M426E-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 49,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 2201E",
+    "baseModel": "FG-2201E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-02-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-2201E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-2200E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 50,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-1048E",
+    "baseModel": "FS-1048E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-01-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-1048E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 51,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 424E-Fiber",
+    "baseModel": "FS-424E-Fiber",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2020-01-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-424E-Fiber",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 52,
+    "applicant": "Fortinet",
+    "productName": "SFP",
+    "baseModel": "FG-TRAN-SFP+SR",
+    "manufacturingCountry": "말레이시아",
+    "certificationDate": "2019-12-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-TRAN-SFP-SR",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 53,
+    "applicant": "Fortinet",
+    "productName": "SFP",
+    "baseModel": "FG-TRAN-SX",
+    "manufacturingCountry": "말레이시아",
+    "certificationDate": "2019-12-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-TRAN-SX",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 54,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-124E-FPOE",
+    "baseModel": "FS-124E-FPOE",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2019-12-23",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124E-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-124E-POE"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 55,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-1500D-DC",
+    "baseModel": "FG-1500D-DC",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-12-23",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-1500D-DC",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 56,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 1101E",
+    "baseModel": "FG-1101E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-12-20",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-1101E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-1100E",
+      "FG-1101E-LENC",
+      "FG-1101E-USG",
+      "FG-1100E-USG",
+      "FORTIGATE-1101E",
+      "FORTIGATE-1100E",
+      "FortiGate 1100E",
+      "FG-1100E-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 57,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-248E-FPOE",
+    "baseModel": "FS-248E-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-11-20",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-248E-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-248E-POE"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 58,
+    "applicant": "Fortinet",
+    "productName": "FortiSwitch 148E",
+    "baseModel": "FS-148E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2019-11-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-148E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 59,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 101F",
+    "baseModel": "FG-101F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-10-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-101F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-100F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 60,
+    "applicant": "Fortinet",
+    "productName": "FortiSandBox 1000F",
+    "baseModel": "FSA-1000F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-09-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSA-1000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FIS-1000F",
+      "FDC-1000F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 61,
+    "applicant": "Fortinet",
+    "productName": "FortiSandBox 500F",
+    "baseModel": "FSA-500F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-09-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FSA-500F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTISANDBOX-500F",
+      "FSA-500F-LENC",
+      "FortiSandBox 500F",
+      "FSA-500F-USG"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 62,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 601E",
+    "baseModel": "FG-601E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2019-04-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-601E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-600E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 63,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 401E",
+    "baseModel": "FG-401E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2019-04-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-401E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-400E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 64,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3401E",
+    "baseModel": "FG-3401E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-04-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3401E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3400E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 65,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-124E",
+    "baseModel": "FS-124E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2019-04-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FS-124E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 66,
+    "applicant": "Fortinet",
+    "productName": "FortiGate 3601E",
+    "baseModel": "FG-3601E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2019-03-29",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-3601E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3600E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 67,
+    "applicant": "Fortinet",
+    "productName": "FORTIMANAGER-300F",
+    "baseModel": "FMG-300F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2019-01-31",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FMG-300F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAZ-800F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 68,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-223E+",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-12-20",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "R-C-Ftn-FAP-22xEPLUS",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-221E+"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 69,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-6301F",
+    "baseModel": "FG-6301F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-11-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-6301F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-6300F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 70,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-6501F",
+    "baseModel": "FG-6501F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-11-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FG-6501F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-6500F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 71,
+    "applicant": "Fortinet",
+    "productName": "FORTIANALYZER-300F",
+    "baseModel": "FAZ-300F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-10-05",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-300F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FMG-200F"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 72,
+    "applicant": "Fortinet",
+    "productName": "FORTIANALYZER-200F",
+    "baseModel": "FAZ-200F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-08-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-R-Ftn-FAZ-200F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 73,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-108E-FPOE",
+    "baseModel": "FS-108E-FPOE",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-07-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FS-108E-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 74,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-U321EV",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-06-28",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "R-CMM-Ftn-FAP-U32xEV",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-U323EV",
+      "FORTIAP-U321EV",
+      "FAP-U323EV"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 75,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-223E",
+    "manufacturingCountry": "태국",
+    "certificationDate": "2018-06-21",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "R-CMM-Ftn-FAP-223E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-221E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 76,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-224E",
+    "baseModel": "FS-224E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-06-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FS-224E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-224E-POE"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 77,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-140E-POE",
+    "baseModel": "FG-140E-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-06-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FG-140E-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 78,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-3980E",
+    "baseModel": "FG-3980E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2018-06-15",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FG-3980E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-3960E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 79,
+    "applicant": "Fortinet",
+    "productName": "FORTISIEM-3500F",
+    "baseModel": "FSM-3500F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2018-05-15",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FSM-3500F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 80,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-548D",
+    "baseModel": "FS-548D",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-05-11",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FS-548D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-524D"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 81,
+    "applicant": "Fortinet",
+    "productName": "SP-FG300E-PS",
+    "baseModel": "SP-FG300E-PS",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-04-05",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-SP-FG300E-PS",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 82,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-501E",
+    "baseModel": "FG-501E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-01-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FG-501E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-500E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 83,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-301E",
+    "baseModel": "FG-301E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2018-01-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FG-301E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-300E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 84,
+    "applicant": "Fortinet",
+    "productName": "FORTISIEM-500F",
+    "baseModel": "FSM-500F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2018-01-23",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FSM-500F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 85,
+    "applicant": "Fortinet",
+    "productName": "FORTIANALYZER-3700F",
+    "baseModel": "FAZ-3700F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2018-01-23",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "R-REM-Ftn-FAZ-3700F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 86,
+    "applicant": "Fortinet",
+    "productName": "FORTIRPS-740",
+    "baseModel": "FRPS-740",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-11-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FRPS-740",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 87,
+    "applicant": "Fortinet",
+    "productName": "FORTISANDBOX-2000E",
+    "baseModel": "FSA-2000E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-11-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FSA-2000E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FSA-2000E -USG",
+      "FSA-2000E -LENC",
+      "FortiSandBox 2000E",
+      "FORTISANDBOX-2000E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 88,
+    "applicant": "Fortinet",
+    "productName": "FORTITESTER-2500E",
+    "baseModel": "FTS-2500E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-11-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FTS-2500E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 89,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-100EF",
+    "baseModel": "FG-100EF",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-11-16",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-100EF",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 90,
+    "applicant": "Fortinet",
+    "productName": "FORTISIEM-2000F",
+    "baseModel": "FSM-2000F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2017-11-14",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FSM-2000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 91,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-30E-3G4G",
+    "baseModel": "FG-30E-3G4G-INTL",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2017-08-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-RMM-Ftn-FG-30E-3G4G",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 92,
+    "applicant": "Fortinet",
+    "productName": "FORTIEXTENDER-40D",
+    "baseModel": "FEX-40D-INTL",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2017-08-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-RMM-Ftn-FEX-40D-INTL",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 93,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-124D",
+    "baseModel": "FS-124D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-08-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-124D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 94,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-424D-FPOE",
+    "baseModel": "FS-424D-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-08-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-424D-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FS-424D-POE"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 95,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-448D-FPOE",
+    "baseModel": "FS-448D-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-08-02",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-448D-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 96,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-321C",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-08-01",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CMM-Ftn-FAP-321C",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 97,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-224D-FPOE",
+    "baseModel": "FS-224D-FPOE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-07-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-224D-FPOE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 98,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-248D",
+    "baseModel": "FS-248D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-07-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-248D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 99,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-448D",
+    "baseModel": "FS-448D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-07-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-448D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 100,
+    "applicant": "Fortinet",
+    "productName": "FORTIWEB-1000E",
+    "baseModel": "FWB-1000E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-07-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FWB-1000E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 101,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-81E",
+    "baseModel": "FG-81E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-06-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-81E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-80E",
+      "FortiGate 80E",
+      "FORTIGATE-80E",
+      "FG-80E-USG",
+      "FG-80E-LENC",
+      "FortiGate 81E",
+      "FORTIGATE-81E",
+      "FG-81E-USG",
+      "FG-81E-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 102,
+    "applicant": "Fortinet",
+    "productName": "FORTIWLC-3000D",
+    "baseModel": "FWC-3000D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-06-29",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FWC-3000D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWC-1000D"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 103,
+    "applicant": "Fortinet",
+    "productName": "FORTIWLM-1000D",
+    "baseModel": "FWM-1000D",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2017-06-14",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FWM-1000D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 104,
+    "applicant": "Fortinet",
+    "productName": "FORTIEXTENDER-20D",
+    "baseModel": "FEX-20D",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2017-06-14",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FEX-20D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 105,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-101E",
+    "baseModel": "FG-101E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-05-19",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-101E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-100E",
+      "FG-100E-NFR"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 106,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-201E",
+    "baseModel": "FG-201E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-04-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-201E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-200E",
+      "FortiGate 200E",
+      "FORTIGATE-200E",
+      "FG-200E-USG",
+      "FortiGate 201E",
+      "FORTIGATE-201E",
+      "FG-201E-USG",
+      "FG-201E-LENC",
+      "FG-200E-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 107,
+    "applicant": "Fortinet",
+    "productName": "FORTISWITCH-124D-POE",
+    "baseModel": "FS-124D-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-04-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FS-124D-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 108,
+    "applicant": "Fortinet",
+    "productName": "FORTIHYPERVISOR-90E",
+    "baseModel": "FHV-90E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-04-04",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FHV-90E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-90E",
+      "FG-91E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 109,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-70D-POE",
+    "baseModel": "FG-70D-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-70D-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 110,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-81E-POE",
+    "baseModel": "FG-81E-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-81E-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-80E-POE"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 111,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATE-30D-POE",
+    "baseModel": "FG-30D-POE",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-22",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FG-30D-POE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 112,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATERUGGED-35D",
+    "baseModel": "FGR-35D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-22",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FGR-35D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 113,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATERUGGED-30D",
+    "baseModel": "FGR-30D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-22",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FGR-30D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 114,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATERUGGED-60D",
+    "baseModel": "FGR-60D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-22",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FGR-60D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 115,
+    "applicant": "Fortinet",
+    "productName": "FORTIGATERUGGED-90D",
+    "baseModel": "FGR-90D",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FGR-90D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 116,
+    "applicant": "Fortinet",
+    "productName": "FORTIEXTENDER-100B",
+    "baseModel": "FEX-100B",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-10",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FEX-100B",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 117,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "OAP832e",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-03-07",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CMM-Ftn-OAP832e",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 118,
+    "applicant": "Fortinet",
+    "productName": "Accessory Card",
+    "baseModel": "FMC-F20",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2017-02-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FMC-F20",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 119,
+    "applicant": "Fortinet",
+    "productName": "Accessory Card",
+    "baseModel": "FMC-XD2",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-02-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FMC-XD2",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 120,
+    "applicant": "Fortinet",
+    "productName": "FORTIMAIL-2000E",
+    "baseModel": "FML-2000E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-02-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FML-2000E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAC-2000E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 121,
+    "applicant": "Fortinet",
+    "productName": "Accessory Card",
+    "baseModel": "FMC-C20",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2017-02-27",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FMC-C20",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 122,
+    "applicant": "Fortinet",
+    "productName": "FortiMail-3200E",
+    "baseModel": "FML-3200E",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2017-02-17",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FML-3200E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FML-3000E",
+      "FAC-3000E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 123,
+    "applicant": "Fortinet",
+    "productName": "FORTISANDBOX-3000E",
+    "baseModel": "FSA-3000E",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2017-02-14",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FSA-3000E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 124,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-S423E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-01-25",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CMM-Ftn-FAP-S42xE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-S421E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 125,
+    "applicant": "Fortinet",
+    "productName": "FortiManager-3000F",
+    "baseModel": "FMG-3000F",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2017-01-24",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FMG-3000F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAZ-3000F",
+      "FMG-3000FL"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 126,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-423E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-01-03",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CMM-Ftn-FAP-42xE",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FAP-421E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 127,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선랜을 포함한 무선접속시스템용 무선기기)",
+    "baseModel": "FAP-U423EV",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2017-01-03",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CMM-Ftn-FAP-U42xEV",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FORTIAP-U423EV",
+      "FORTIAP-U421EV",
+      "FAP-U421EV"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 128,
+    "applicant": "Fortinet",
+    "productName": "FortiWLC-500D",
+    "baseModel": "FWC-500D",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2016-12-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FWC-500D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWC-200D"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 129,
+    "applicant": "Fortinet",
+    "productName": "FortiADC-100F",
+    "baseModel": "FAD-100F",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2016-12-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FAD-100F",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWC-50D",
+      "FWM-100D"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 130,
+    "applicant": "Fortinet",
+    "productName": "FortiCore-3600E",
+    "baseModel": "FCE-3600E",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2016-12-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FCE-3600E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FCR-3600E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 131,
+    "applicant": "Fortinet",
+    "productName": "FortiWeb-600D",
+    "baseModel": "FWB-600D",
+    "manufacturingCountry": "미국",
+    "certificationDate": "2016-12-28",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-REM-Ftn-FWB-600D",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 132,
+    "applicant": "Fortinet",
+    "productName": "FortiWiFi-50E",
+    "baseModel": "FWF-50E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2016-11-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-RMM-Ftn-FWF-50E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FG-52E",
+      "FWF-51E",
+      "FG-51E"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 133,
+    "applicant": "Fortinet",
+    "productName": "FortiWiFi-30E",
+    "baseModel": "FWF-30E",
+    "manufacturingCountry": "중국",
+    "certificationDate": "2016-11-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-RMM-Ftn-FWF-30E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 134,
+    "applicant": "Fortinet",
+    "productName": "FortiWiFi-60E",
+    "baseModel": "FWF-60E",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2016-11-30",
+    "certificationStatus": "적합등록",
+    "certificationNumber": "MSIP-RMM-Ftn-FWF-60E",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [
+      "FWF-61E",
+      "FG-61E",
+      "FWF-61E-K",
+      "FortiGate 61E",
+      "FORTIGATE-61E",
+      "FG-61E-USG",
+      "FG-61E-LENC",
+      "FortiWiFi 61E",
+      "FORTIWIFI-61E",
+      "FORTIWIFI-60E",
+      "FWF-61E-USG",
+      "FWF-60E-USG",
+      "FWF-60E-LENC",
+      "FortiWiFi 60E",
+      "FWF-61E-LENC"
+    ],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 135,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선데이터통신시스템용 무선기기)",
+    "baseModel": "PCE4302AN",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2016-11-28",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CRM-Ftn-PCE4302AN",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  },
+  {
+    "sourceRow": 136,
+    "applicant": "Fortinet",
+    "productName": "특정소출력 무선기기(무선데이터통신시스템용 무선기기)",
+    "baseModel": "EMP7618",
+    "manufacturingCountry": "대만",
+    "certificationDate": "2016-11-25",
+    "certificationStatus": "적합인증",
+    "certificationNumber": "MSIP-CRM-Ftn-EMP7618",
+    "manufacturer": "Fortinet",
+    "derivativeModels": [],
+    "sourceFile": "Device_list1.xls"
+  }
+]

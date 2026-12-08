@@ -1,0 +1,112 @@
+{{define "profile"}}
+<section class="page-heading"><h1>내 프로필</h1></section>
+<p>{{template "member" .Community.Member}}</p>
+<p>관리자 등록용 Google 계정 ID <code>{{.Community.Member.ID}}</code></p>
+<form class="community-form" method="post" action="/community/profile">
+  <input type="hidden" name="csrf" value="{{.Community.CSRF}}">
+  <label>닉네임<input name="nickname" value="{{.Community.Member.Nickname}}" required maxlength="40"></label>
+  <label>프로필 사진 주소<input name="picture" type="url" value="{{.Community.Member.Picture}}" placeholder="https://…"></label>
+  <button>프로필 저장</button>
+</form>
+{{if .Community.Member.Admin}}<p><a href="/admin/posts">새 글 작성</a></p>{{end}}
+<form class="community-form" method="post" action="/auth/logout">
+  <input type="hidden" name="csrf" value="{{.Community.CSRF}}">
+  <button>로그아웃</button>
+</form>
+{{end}}
+
+{{define "editor"}}
+<section class="page-heading"><h1>{{.Title}}</h1></section>
+<form class="community-form community-editor" method="post" action="/admin/posts" enctype="multipart/form-data">
+  <input type="hidden" name="csrf" value="{{.Community.CSRF}}">
+  {{if .Community.Editing}}
+  <input type="hidden" name="editing" value="yes">
+  <input type="hidden" name="solution" value="{{.Post.Solution}}">
+  <input type="hidden" name="slug" value="{{.Post.Slug}}">
+  {{else}}
+  <label>게시판<select required name="solution">{{range .Solutions}}<option value="{{.Slug}}" {{if eq .Slug $.Post.Solution}}selected{{end}}>{{.Name}}</option>{{end}}</select></label>
+  {{end}}
+  <label>분류<select required name="category">{{range .Categories}}{{if .Slug}}<option value="{{.Slug}}" {{if eq .Slug $.Post.Category}}selected{{end}}>{{.Name}}</option>{{end}}{{end}}</select></label>
+  <label>제목<input name="title" value="{{.Post.Title}}" required maxlength="130"></label>
+  <label>공지 순서<input name="notice_order" type="number" min="0" max="9999" value="{{.Post.NoticeOrder}}"><small>0이면 일반 글입니다. 숫자가 작을수록 위에 표시합니다.</small></label>
+  <label>요약<input name="summary" value="{{.Post.Summary}}" maxlength="300"></label>
+  <div class="editor-modes" id="editor-modes" hidden>
+    <button type="button" id="visual-mode" aria-pressed="true">일반 편집</button>
+    <button type="button" id="markdown-mode" aria-pressed="false">Markdown</button>
+  </div>
+  <div id="visual-editor" hidden>
+    <div class="editor-toolbar" aria-label="본문 서식">
+      <button type="button" data-format="p">본문</button>
+      <button type="button" data-format="h2">제목</button>
+      <button type="button" data-format="ul">목록</button>
+      <button type="button" data-format="pre">코드</button>
+    </div>
+    <div id="rich-body" class="prose" contenteditable="true" role="textbox" aria-label="게시글 본문" aria-multiline="true"></div>
+  </div>
+  <div id="markdown-editor" class="editor-columns">
+    <label>본문 (Markdown)<textarea name="body" required rows="15">{{.Post.Body}}</textarea></label>
+    <section class="editor-preview" aria-labelledby="editor-preview-title">
+      <h2 id="editor-preview-title">게시글 미리보기</h2>
+      <div class="prose" id="post-body-preview"></div>
+    </section>
+  </div>
+  <label>이미지 첨부 (최대 1 MiB)<input id="post-image-input" name="image" type="file" aria-describedby="post-image-error" accept="image/png,image/jpeg,image/gif,image/webp"></label>
+  <p id="post-image-error" role="alert" hidden></p>
+  <script src="/static/editor.js?v=2" defer></script>
+  <button>게시글 저장</button>
+</form>
+{{end}}
+
+{{define "member"}}
+<span class="community-member">{{if .Picture}}<img src="{{.Picture}}" alt="" referrerpolicy="no-referrer">{{end}}<strong>{{.Nickname}}</strong> <small>{{.Grade}}</small></span>
+{{end}}
+
+{{define "discussion"}}
+<section id="comments" class="community-discussion">
+<h2>댓글</h2>
+{{if .Community.Member.ID}}
+<form class="community-form" action="/community/comments" method="post">
+  {{template "comment-fields" .}}
+  <label>댓글<textarea name="body" rows="3" required maxlength="2500"></textarea></label>
+  <button name="action" value="comment">댓글 등록</button>
+</form>
+{{else}}<p><a href="/auth/login">로그인</a>하고 댓글을 남겨보세요.</p>{{end}}
+{{range $i, $comment := .Discussion.Roots}}
+<article class="result community-comment">
+  {{if and (eq $i 0) (gt .Score 0)}}<strong class="tag">베스트 댓글</strong>{{end}}
+  {{template "member" .Author}}
+  <p>{{.Body}}</p>
+  {{template "recommend" (commentAction $ .)}}
+  {{if $.Community.Member.ID}}
+  <details><summary>답글 작성</summary>
+    <form class="community-form" action="/community/comments" method="post">
+      {{template "comment-fields" $}}
+      <input type="hidden" name="target" value="{{.ID}}">
+      <label>답글<textarea name="body" rows="2" required maxlength="2500"></textarea></label>
+      <button name="action" value="comment">답글 등록</button>
+    </form>
+  </details>
+  {{end}}
+  {{range index $.Discussion.Replies $comment.ID}}
+  <article class="community-reply">{{template "member" .Author}}<p>{{.Body}}</p>{{template "recommend" (commentAction $ .)}}</article>
+  {{end}}
+</article>
+{{else}}<p>등록된 댓글이 없습니다.</p>{{end}}
+</section>
+{{end}}
+
+{{define "comment-fields"}}
+<input type="hidden" name="csrf" value="{{.Community.CSRF}}">
+<input type="hidden" name="solution" value="{{.Solution.Slug}}">
+<input type="hidden" name="slug" value="{{.Post.Slug}}">
+{{end}}
+
+{{define "recommend"}}
+{{if .Page.Community.Member.ID}}
+<form action="/community/comments" method="post">
+  {{template "comment-fields" .Page}}
+  <input type="hidden" name="target" value="{{.Comment.ID}}">
+  <button name="action" value="recommend">추천 {{.Comment.Score}}</button>
+</form>
+{{else}}<small>추천 {{.Comment.Score}}</small>{{end}}
+{{end}}

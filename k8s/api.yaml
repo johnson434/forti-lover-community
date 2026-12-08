@@ -1,0 +1,73 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: forti-lover-dev
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: posts-dev
+  namespace: forti-lover-dev
+data:
+  APP_ENV: dev
+  POSTS_TABLE: forti-lover-community-dev-posts
+  DYNAMODB_ENDPOINT: http://dynamodb-local:8000
+  AWS_REGION: ap-northeast-2
+  AWS_ACCESS_KEY_ID: local
+  AWS_SECRET_ACCESS_KEY: local
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: forti-lover-community
+  namespace: forti-lover-dev
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: forti-lover-community
+  template:
+    metadata:
+      labels:
+        app: forti-lover-community
+    spec:
+      containers:
+        - name: api
+          image: forti-lover-community:dev
+          imagePullPolicy: Never
+          envFrom:
+            - configMapRef:
+                name: posts-dev
+            - secretRef:
+                name: community-auth
+                optional: true
+          ports:
+            - name: http
+              containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+          resources:
+            requests:
+              cpu: 25m
+              memory: 16Mi
+            limits:
+              memory: 64Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: forti-lover-community
+  namespace: forti-lover-dev
+spec:
+  selector:
+    app: forti-lover-community
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http
